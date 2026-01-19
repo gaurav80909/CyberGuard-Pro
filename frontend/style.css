@@ -1,0 +1,54 @@
+body {
+    background: black;
+    font-family: Arial;
+    color: #00ffd5;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.container {
+    border:2px solid #00ffd5;
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 0 20px #00ffd5;
+    width:700px;
+    text-align:center;
+}
+
+.input-area {
+    display:flex;
+    justify-content:center;
+    gap:10px;
+}
+
+input {
+    width:60%;
+    padding:10px;
+    border-radius:8px;
+    border:none;
+}
+
+button {
+    background:#00ffd5;
+    border:none;
+    padding:10px 20px;
+    border-radius:8px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.progress-container {
+    background:#222;
+    height:18px;
+    border-radius:10px;
+    margin-top:15px;
+}
+
+#progressBar {
+    height:100%;
+    width:0%;
+    background:#00ffd5;
+    border-radius:10px;
+}
